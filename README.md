@@ -55,3 +55,7 @@ Aspiring Data Analyst
 ---
 
 ⭐ Thank you for visiting my project!
+
+## 📊 Sales Visualization
+
+![Sales Chart](sales_chart.png)
