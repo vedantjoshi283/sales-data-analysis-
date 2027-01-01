@@ -59,3 +59,20 @@ Aspiring Data Analyst
 ## 📊 Sales Visualization
 
 ![Sales Chart](sales_chart.png)
+
+
+## 📈 Project Results
+
+| Metric | Result |
+|---|---:|
+| Total Revenue | ₹1,84,000 |
+| Average Product Price | ₹16,700 |
+| Highest Revenue | ₹1,00,000 |
+| Lowest Revenue | ₹5,000 |
+| Total Products | 5 |
+
+## 🔍 Key Insights
+
+- Laptop generated the highest revenue.
+- Mouse and Keyboard generated the lowest revenue.
+- Product-wise revenue was visualized using Matplotlib.
